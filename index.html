@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aku Cinta Bahasa Arab · Kelas III MI</title>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#dfe9e6;--page:#fff;--ink:#17323a;--teal:#0b6e69;--sun:#f4b63f;--soft:#eef6f3}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1b1f;--page:#162a30;--ink:#e7f1ef;--teal:#63cfc4;--soft:#1f383f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Andika,system-ui,sans-serif}
+main{max-width:760px;margin:16px auto;background:var(--page);padding:24px clamp(16px,5vw,48px);border-left:12px solid var(--teal);border-radius:4px 16px 16px 4px;min-height:80vh}
+h1,h2,h3{line-height:1.3;color:var(--teal)}h3{margin-top:32px;border-bottom:3px solid var(--sun)}
+.ar{font-family:'Noto Naskh Arabic',serif;font-size:1.6em;line-height:2;direction:rtl}
+nav{position:sticky;bottom:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:8px;background:var(--bg)}
+button,select{font:inherit;padding:8px 14px;border:2px solid var(--teal);border-radius:8px;background:var(--page);color:var(--ink);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.grid button{background:var(--soft);border-color:transparent;text-align:center}
+.grid b{display:block;font-size:2em}.grid .ar,.grid small{display:block}
+.line{background:var(--soft);padding:4px 14px;margin:8px 0;border-radius:8px}.line small{display:block}
+.hide small.t{visibility:hidden}a{color:var(--teal)}textarea{width:100%;font:inherit;background:var(--soft);color:var(--ink)}
+.ok{background:#2e8b57!important;color:#fff}.no{background:#b3453a!important;color:#fff}
+@media print{nav,button.np{display:none}main{border:0;margin:0;break-after:page}body{background:#fff}}
+</style></head><body><div id="book"></div>
+<nav><button id="prev">Sebelumnya</button><select id="toc" aria-label="Daftar isi"></select><button id="next">Berikutnya</button><button id="tr">Terjemahan</button><button id="pr">Cetak / PDF</button></nav>
+<script src="data.js"></script><script src="app.js"></script></body></html>
